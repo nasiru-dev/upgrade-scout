@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "status": "ok",
+  "final": "```\npackage     installed -> target  bump   verdict   evidence\n----------------------------------------------------------\nidna              3.7 -> 3.22    minor  SAFE      0 removed/deprecated symbols, 0 call sites\npackaging        21.3 -> 26.4    major  SAFE      1 removed/deprecated symbols, 0 call sites\ntabulate        0.9.0 -> 0.10.0  minor  SAFE      1 removed/deprecated symbols, 0 call sites\nurllib3       1.26.20 -> 2.8.1   major  BREAKS    fleetcheck/http.py:16\n```\n- `fleetcheck/http.py:16`: Replace `method_whitelist` with `allowed_methods` in `urllib3.util.retry.Retry`.",
+  "payloads": [
+    {
+      "text": "```\npackage     installed -> target  bump   verdict   evidence\n----------------------------------------------------------\nidna              3.7 -> 3.22    minor  SAFE      0 removed/deprecated symbols, 0 call sites\npackaging        21.3 -> 26.4    major  SAFE      1 removed/deprecated symbols, 0 call sites\ntabulate        0.9.0 -> 0.10.0  minor  SAFE      1 removed/deprecated symbols, 0 call sites\nurllib3       1.26.20 -> 2.8.1   major  BREAKS    fleetcheck/http.py:16\n```\n- `fleetcheck/http.py:16`: Replace `method_whitelist` with `allowed_methods` in `urllib3.util.retry.Retry`.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 13596,
+    "output": 435,
+    "cacheRead": 12129,
+    "cacheWrite": 0,
+    "total": 26160
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 4,
+  "toolSummary": {
+    "calls": 3,
+    "tools": [
+      "skills_read",
+      "upgrade_scout_prepare",
+      "upgrade_scout_analyze"
+    ],
+    "failures": 0
+  },
+  "model": "gemini-3.5-flash-lite",
+  "provider": "google",
+  "sessionId": "e77e6abd-bb5a-4f3c-a779-ba862005d234"
+}

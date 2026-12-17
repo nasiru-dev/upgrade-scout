@@ -1,0 +1,17 @@
+# Where Upgrade Scout reads each dependency's changelog in live mode.
+# Offline mode (--offline) reads the snapshots in ../fixtures instead.
+[packages.packaging]
+import = "packaging"
+changelog = "https://raw.githubusercontent.com/pypa/packaging/main/CHANGELOG.rst"
+
+[packages.urllib3]
+import = "urllib3"
+changelog = "https://raw.githubusercontent.com/urllib3/urllib3/main/CHANGES.rst"
+
+[packages.tabulate]
+import = "tabulate"
+changelog = "https://raw.githubusercontent.com/astanin/python-tabulate/master/CHANGELOG"
+
+[packages.idna]
+import = "idna"
+changelog = "https://raw.githubusercontent.com/kjd/idna/master/HISTORY.md"

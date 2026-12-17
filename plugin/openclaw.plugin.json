@@ -1,0 +1,31 @@
+{
+  "id": "upgrade-scout",
+  "name": "Upgrade Scout",
+  "description": "Breaking-change radar for Python dependencies: changelog slicing, AST call-site proof, a persistent upgrade ledger, and test-gated safe upgrades.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "scoutRoot": {
+        "type": "string",
+        "description": "Directory containing the scout Python package."
+      },
+      "python": {
+        "type": "string",
+        "description": "Python interpreter used to run scout (stdlib only)."
+      }
+    }
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "contracts": {
+    "tools": [
+      "upgrade_scout_prepare",
+      "upgrade_scout_analyze",
+      "upgrade_scout_defer",
+      "upgrade_scout_apply_safe",
+      "upgrade_scout_ledger"
+    ]
+  }
+}

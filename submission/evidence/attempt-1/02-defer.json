@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Deferred `urllib3` to target `2.8.1` with reason: Retry(method_whitelist=...) must be migrated to allowed_methods first; owner: platform team.",
+  "payloads": [
+    {
+      "text": "Deferred `urllib3` to target `2.8.1` with reason: Retry(method_whitelist=...) must be migrated to allowed_methods first; owner: platform team.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 9624,
+    "output": 125,
+    "cacheRead": 4022,
+    "cacheWrite": 0,
+    "total": 13771
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 3,
+  "toolSummary": {
+    "calls": 2,
+    "tools": [
+      "skills_read",
+      "upgrade_scout_defer"
+    ],
+    "failures": 0
+  },
+  "model": "gemini-3.5-flash-lite",
+  "provider": "google",
+  "sessionId": "e3b983a4-89b0-4794-9bec-0daa581d640c"
+}

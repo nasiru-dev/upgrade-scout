@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "status": "ok",
+  "final": "```text\n+-----------+-----------+--------+---------------+--------------------+\n| Package   | Installed | Target | Status        | Ledger Note        |\n+-----------+-----------+--------+---------------+--------------------+\n| idna      | 3.22      | 3.22   | up-to-date    | upgraded by apply  |\n| packaging | 26.4      | 26.4   | up-to-date    | upgraded by apply  |\n| tabulate  | 0.10.0    | 0.10.0 | up-to-date    | upgraded by apply  |\n| urllib3   | 1.26.20   | 2.8.1  | deferred      | deferred: Retry(...) |\n+-----------+-----------+--------+---------------+--------------------+\n```\n\nAll dependencies are up to date or currently deferred (`urllib3` due to `Retry(method_whitelist=...)`).",
+  "payloads": [
+    {
+      "text": "```text\n+-----------+-----------+--------+---------------+--------------------+\n| Package   | Installed | Target | Status        | Ledger Note        |\n+-----------+-----------+--------+---------------+--------------------+\n| idna      | 3.22      | 3.22   | up-to-date    | upgraded by apply  |\n| packaging | 26.4      | 26.4   | up-to-date    | upgraded by apply  |\n| tabulate  | 0.10.0    | 0.10.0 | up-to-date    | upgraded by apply  |\n| urllib3   | 1.26.20   | 2.8.1  | deferred      | deferred: Retry(...) |\n+-----------+-----------+--------+---------------+--------------------+\n```\n\nAll dependencies are up to date or currently deferred (`urllib3` due to `Retry(method_whitelist=...)`).",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "unavailable"
+    },
+    "contextUsage": {
+      "state": "unavailable"
+    }
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 4,
+  "toolSummary": {
+    "calls": 2,
+    "tools": [
+      "skills_read",
+      "upgrade_scout_prepare"
+    ],
+    "failures": 0
+  },
+  "model": "gemini-3.5-flash-lite",
+  "provider": "google",
+  "sessionId": "d81fd71c-e88e-48f9-9eee-ece796c65b12"
+}

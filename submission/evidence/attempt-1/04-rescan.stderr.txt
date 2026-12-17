@@ -1,0 +1,5 @@
+[provider-error] Model request failed sessionKey="agent:main:explicit:d81fd71c-e88e-48f9-9eee-ece796c65b12" runId="d81fd71c-e88e-48f9-9eee-ece796c65b12" requestId="d81fd71c-e88e-48f9-9eee-ece796c65b12:model:3" requestNumber=3 provider=google model=gemini-3.5-flash-lite name=Error code=service_unavailable type=google_interactions_stream_error
+[agent/embedded] embedded run agent end: runId=d81fd71c-e88e-48f9-9eee-ece796c65b12 isError=true model=gemini-3.5-flash-lite provider=google failoverReason=overloaded
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[agents/agent-command] [agent] run d81fd71c-e88e-48f9-9eee-ece796c65b12 ended with stopReason=stop
+2026-12-17T19:44:50.008+01:00 [state/agent-db] agent database clean-close receipt: written; agent=main

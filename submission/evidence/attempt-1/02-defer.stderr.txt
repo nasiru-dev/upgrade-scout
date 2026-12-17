@@ -1,0 +1,3 @@
+[agents/agent-command] [agent] run e3b983a4-89b0-4794-9bec-0daa581d640c ended with stopReason=stop
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+2026-12-17T19:43:44.271+01:00 [state/agent-db] agent database clean-close receipt: written; agent=main

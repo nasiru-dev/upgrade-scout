@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "status": "ok",
+  "final": "```text\npackage     installed -> target  bump   verdict   evidence\n----------------------------------------------------------\nidna             3.22 -> 3.22    none   UPGRADED  upgraded by apply-safe at 2026-12-17T19:47:04+01:00\npackaging        26.4 -> 26.4    none   UPGRADED  upgraded by apply-safe at 2026-12-17T19:47:04+01:00\ntabulate       0.10.0 -> 0.10.0  none   UPGRADED  upgraded by apply-safe at 2026-12-17T19:47:04+01:00\nurllib3       1.26.20 -> 2.8.1   major  DEFERRED  fleetcheck/http.py:16\n```\n- fleetcheck/http.py:16 - Replace `method_whitelist` with `allowed_methods` in `urllib3.util.retry.Retry`.",
+  "payloads": [
+    {
+      "text": "```text\npackage     installed -> target  bump   verdict   evidence\n----------------------------------------------------------\nidna             3.22 -> 3.22    none   UPGRADED  upgraded by apply-safe at 2026-12-17T19:47:04+01:00\npackaging        26.4 -> 26.4    none   UPGRADED  upgraded by apply-safe at 2026-12-17T19:47:04+01:00\ntabulate       0.10.0 -> 0.10.0  none   UPGRADED  upgraded by apply-safe at 2026-12-17T19:47:04+01:00\nurllib3       1.26.20 -> 2.8.1   major  DEFERRED  fleetcheck/http.py:16\n```\n- fleetcheck/http.py:16 - Replace `method_whitelist` with `allowed_methods` in `urllib3.util.retry.Retry`.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 12072,
+    "output": 376,
+    "cacheRead": 8048,
+    "cacheWrite": 0,
+    "total": 20496
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 4,
+  "toolSummary": {
+    "calls": 3,
+    "tools": [
+      "skills_read",
+      "upgrade_scout_prepare",
+      "upgrade_scout_analyze"
+    ],
+    "failures": 0
+  },
+  "model": "gemini-3.5-flash-lite",
+  "provider": "google",
+  "sessionId": "9d4b0975-1d7a-4486-b783-330c2e7b9653"
+}

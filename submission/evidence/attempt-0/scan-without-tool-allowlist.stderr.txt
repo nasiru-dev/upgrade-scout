@@ -1,0 +1,15 @@
+[agents/code-mode] Code Mode execution failed sessionId=dbe4e27c-c7e0-4094-92ee-33a22579594e sessionKey=agent:main:explicit:dbe4e27c-c7e0-4094-92ee-33a22579594e runId=dbe4e27c-c7e0-4094-92ee-33a22579594e toolCallId=call_7120193252200207814 codeModeRunId=cm_7b603d4c-352c-4cbe-9fd0-130ff4a2c9cc workerId=code-mode-node:1 failurePhase=input bridgeDispatchStarted=false errorCategory=Error
+[agent/embedded] tool-search: hydrated deferred directory tool ls
+[agent/embedded] tool-search: hydrated deferred directory tool read
+[agent/embedded] tool-search: hydrated deferred directory tool read
+[agent/embedded] tool-search: hydrated deferred directory tool read
+[agent/embedded] tool-search: hydrated deferred directory tool ls
+[agents/code-mode] Code Mode execution failed sessionId=dbe4e27c-c7e0-4094-92ee-33a22579594e sessionKey=agent:main:explicit:dbe4e27c-c7e0-4094-92ee-33a22579594e runId=dbe4e27c-c7e0-4094-92ee-33a22579594e toolCallId=call_10854278149325318370 codeModeRunId=cm_369887e6-c0a4-4aeb-99d0-69e8901ed2a6 workerId=code-mode-node:1 failurePhase=input bridgeDispatchStarted=false errorCategory=Error
+[agent/embedded] tool-search: hydrated deferred directory tool ls
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[agent/embedded] tool-search: hydrated deferred directory tool ls
+[agent/embedded] tool-search: hydrated deferred directory tool read
+[agent/embedded] tool-search: hydrated deferred directory tool read
+[agent/embedded] tool-search: hydrated deferred directory tool read
+[agents/agent-command] [agent] run dbe4e27c-c7e0-4094-92ee-33a22579594e ended with stopReason=stop
+2026-12-17T19:28:23.649+01:00 [state/agent-db] agent database clean-close receipt: written; agent=main

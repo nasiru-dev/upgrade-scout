@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Successfully bumped `idna`, `packaging`, and `tabulate`.\nPytest summary: `10 passed, 2 warnings in 0.13s`.",
+  "payloads": [
+    {
+      "text": "Successfully bumped `idna`, `packaging`, and `tabulate`.\nPytest summary: `10 passed, 2 warnings in 0.13s`.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 9618,
+    "output": 111,
+    "cacheRead": 4022,
+    "cacheWrite": 0,
+    "total": 13751
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 3,
+  "toolSummary": {
+    "calls": 2,
+    "tools": [
+      "skills_read",
+      "upgrade_scout_apply_safe"
+    ],
+    "failures": 0
+  },
+  "model": "gemini-3.5-flash-lite",
+  "provider": "google",
+  "sessionId": "d0898088-cec2-4a6e-83a9-a51c7b594e35"
+}

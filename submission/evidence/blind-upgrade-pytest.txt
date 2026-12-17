@@ -1,0 +1,6 @@
+
+fleetcheck/http.py:12: TypeError
+=========================== short test summary info ============================
+FAILED tests/test_http.py::test_retry_only_idempotent_methods - TypeError: Re...
+FAILED tests/test_http.py::test_pool_carries_retry_policy - TypeError: Retry....
+2 failed, 8 passed in 0.17s

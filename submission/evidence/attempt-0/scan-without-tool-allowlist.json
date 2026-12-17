@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "status": "ok",
+  "final": "I have successfully scanned and evaluated the sample app (`fleetcheck`) using **Upgrade Scout** in offline demo mode:\n\n1. **Prepared Analysis**: Read pinned requirements (`idna`, `packaging`, `tabulate`, `urllib3`) and extracted risk-filtered changelog slices from offline fixtures.\n2. **Impact Analysis**:\n   - **`idna`** (3.7 → 3.22): Verdict **Safe** (0 call sites affected).\n   - **`packaging`** (21.3 → 26.4): Verdict **Safe** (`LegacyVersion` removed, but 0 call sites in repo).\n   - **`tabulate`** (0.9.0 → 0.10.0): Verdict **Safe** (`PRESERVE_STERILITY` global changed, but 0 call sites in repo).\n   - **`urllib3`** (1.26.20 → 2.8.1): Verdict **Breaks-code** (found breaking usage of `method_whitelist` at `fleetcheck/http.py:16`).\n3. **Safe Application**: Successfully applied upgrades for the safe packages (`idna`, `packaging`, `tabulate`), verified them against the test suite (`10 passed`), and updated pins in `requirements.txt`. `urllib3` was correctly identified as breaking code due to the deprecated parameter usage.",
+  "payloads": [
+    {
+      "text": "I have successfully scanned and evaluated the sample app (`fleetcheck`) using **Upgrade Scout** in offline demo mode:\n\n1. **Prepared Analysis**: Read pinned requirements (`idna`, `packaging`, `tabulate`, `urllib3`) and extracted risk-filtered changelog slices from offline fixtures.\n2. **Impact Analysis**:\n   - **`idna`** (3.7 → 3.22): Verdict **Safe** (0 call sites affected).\n   - **`packaging`** (21.3 → 26.4): Verdict **Safe** (`LegacyVersion` removed, but 0 call sites in repo).\n   - **`tabulate`** (0.9.0 → 0.10.0): Verdict **Safe** (`PRESERVE_STERILITY` global changed, but 0 call sites in repo).\n   - **`urllib3`** (1.26.20 → 2.8.1): Verdict **Breaks-code** (found breaking usage of `method_whitelist` at `fleetcheck/http.py:16`).\n3. **Safe Application**: Successfully applied upgrades for the safe packages (`idna`, `packaging`, `tabulate`), verified them against the test suite (`10 passed`), and updated pins in `requirements.txt`. `urllib3` was correctly identified as breaking code due to the deprecated parameter usage.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 181062,
+    "output": 4533,
+    "cacheRead": 442127,
+    "cacheWrite": 0,
+    "total": 627722
+  },
+  "codeModeEngaged": true,
+  "assistantTurns": 35,
+  "bridgeCalls": {
+    "search": 1,
+    "describe": 0,
+    "call": 19
+  },
+  "toolSummary": {
+    "calls": 53,
+    "tools": [
+      "exec",
+      "ls",
+      "read"
+    ],
+    "failures": 3
+  },
+  "model": "gemini-3.5-flash-lite",
+  "provider": "google",
+  "sessionId": "dbe4e27c-c7e0-4094-92ee-33a22579594e"
+}

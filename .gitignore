@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+plugin/node_modules/
+plugin/dist/
+sample-app/.venv/
+sample-app/.upgrade-scout/
+submission/demo/frames/

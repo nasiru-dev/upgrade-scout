@@ -1,0 +1,12 @@
+[
+ {
+  "name": "billing",
+  "url": "https://billing.internal.example/version",
+  "policy": ">=2.4,<3"
+ },
+ {
+  "name": "münchen-edge",
+  "url": "https://münchen-edge.example/version",
+  "policy": ">=1.9"
+ }
+]

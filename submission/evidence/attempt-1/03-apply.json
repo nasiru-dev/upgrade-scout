@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Bumped packages: `idna` (to 3.22), `packaging` (to 26.4), and `tabulate` (to 0.10.0).\nPytest summary: 10 passed, 2 warnings in 0.13s.",
+  "payloads": [
+    {
+      "text": "Bumped packages: `idna` (to 3.22), `packaging` (to 26.4), and `tabulate` (to 0.10.0).\nPytest summary: 10 passed, 2 warnings in 0.13s.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 9512,
+    "output": 143,
+    "cacheRead": 4021,
+    "cacheWrite": 0,
+    "total": 13676
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 3,
+  "toolSummary": {
+    "calls": 2,
+    "tools": [
+      "skills_read",
+      "upgrade_scout_apply_safe"
+    ],
+    "failures": 0
+  },
+  "model": "gemini-3.5-flash-lite",
+  "provider": "google",
+  "sessionId": "9b4831ef-6a88-48d4-8ec9-97a7dffb716a"
+}

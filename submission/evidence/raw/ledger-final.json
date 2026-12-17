@@ -1,0 +1,267 @@
+{
+ "packages": [
+  {
+   "name": "idna",
+   "installed": "3.22",
+   "target": "3.22",
+   "bump": "minor",
+   "verdict": "upgraded",
+   "rationale": "applied 3.22; pytest: 10 passed, 2 warnings in 0.13s",
+   "call_sites": [],
+   "symbols": [],
+   "diff_sha": "5f7ccfee66fd031a",
+   "defer_reason": null,
+   "deferred_target": null,
+   "updated_at": "2026-12-17T19:47:04+01:00"
+  },
+  {
+   "name": "packaging",
+   "installed": "26.4",
+   "target": "26.4",
+   "bump": "major",
+   "verdict": "upgraded",
+   "rationale": "applied 26.4; pytest: 10 passed, 2 warnings in 0.13s",
+   "call_sites": [],
+   "symbols": [
+    {
+     "change": "removed",
+     "symbol": "packaging.metadata.Metadata",
+     "version": "24.0"
+    },
+    {
+     "change": "removed",
+     "symbol": "packaging._structures",
+     "version": "26.2"
+    },
+    {
+     "change": "renamed",
+     "symbol": "packaging.utils.format_full_version",
+     "version": "26.1"
+    },
+    {
+     "change": "removed",
+     "symbol": "packaging.requirements.Requirement.url",
+     "version": "23.2"
+    },
+    {
+     "change": "removed",
+     "symbol": "packaging.specifiers.LegacySpecifier",
+     "version": "22.0"
+    },
+    {
+     "change": "removed",
+     "symbol": "packaging.version.LegacyVersion",
+     "version": "22.0"
+    }
+   ],
+   "diff_sha": "1248fc3d42cfe5c3",
+   "defer_reason": null,
+   "deferred_target": null,
+   "updated_at": "2026-12-17T19:47:04+01:00"
+  },
+  {
+   "name": "tabulate",
+   "installed": "0.10.0",
+   "target": "0.10.0",
+   "bump": "minor",
+   "verdict": "upgraded",
+   "rationale": "applied 0.10.0; pytest: 10 passed, 2 warnings in 0.13s",
+   "call_sites": [],
+   "symbols": [
+    {
+     "change": "removed",
+     "symbol": "tabulate.PRESERVE_STERILITY",
+     "version": "0.10.0"
+    }
+   ],
+   "diff_sha": "a793fd729cac7e2c",
+   "defer_reason": null,
+   "deferred_target": null,
+   "updated_at": "2026-12-17T19:47:04+01:00"
+  },
+  {
+   "name": "urllib3",
+   "installed": "1.26.20",
+   "target": "2.8.1",
+   "bump": "major",
+   "verdict": "deferred",
+   "rationale": "Retry(method_whitelist=...) must be migrated to allowed_methods first; owner: platform team",
+   "call_sites": [
+    {
+     "symbol": "urllib3.util.retry.Retry",
+     "param": "method_whitelist",
+     "change": "removed",
+     "version": "2.0.0",
+     "file": "fleetcheck/http.py",
+     "line": 16,
+     "match": "keyword method_whitelist= in call to urllib3.util.retry.Retry",
+     "code": "method_whitelist=SAFE_METHODS,",
+     "rg_confirmed": true
+    }
+   ],
+   "symbols": [
+    {
+     "change": "removed",
+     "symbol": "urllib3.contrib.appengine.AppEngineManager",
+     "version": "2.0.0"
+    },
+    {
+     "change": "removed",
+     "param": "method_whitelist",
+     "symbol": "urllib3.util.retry.Retry",
+     "version": "2.0.0"
+    },
+    {
+     "change": "removed",
+     "param": "DEFAULT_REDIRECT_HEADERS_BLACKLIST",
+     "symbol": "urllib3.util.retry.Retry",
+     "version": "2.0.0"
+    },
+    {
+     "change": "removed",
+     "symbol": "urllib3.HTTPResponse.from_httplib",
+     "version": "2.0.0"
+    },
+    {
+     "change": "removed",
+     "symbol": "urllib3.request",
+     "version": "2.0.0"
+    },
+    {
+     "change": "removed",
+     "symbol": "urllib3.contrib.ntlmpool",
+     "version": "2.0.0"
+    },
+    {
+     "change": "removed",
+     "symbol": "urllib3.util.ssl_.DEFAULT_CIPHERS",
+     "version": "2.0.0"
+    },
+    {
+     "change": "removed",
+     "symbol": "urllib3.util.ssl_.HAS_SNI",
+     "version": "2.0.0"
+    },
+    {
+     "change": "removed",
+     "symbol": "urllib3.util.ssl_.USE_DEFAULT_SSLCONTEXT_CIPHERS",
+     "version": "2.0.0"
+    },
+    {
+     "change": "removed",
+     "symbol": "urllib3.exceptions.SNIMissingWarning",
+     "version": "2.0.0"
+    },
+    {
+     "change": "removed",
+     "symbol": "urllib3.connectionpool.HTTPConnectionPool._prepare_conn",
+     "version": "2.0.0"
+    },
+    {
+     "change": "removed",
+     "symbol": "urllib3.connection.HTTPSConnection.tls_in_tls_required",
+     "version": "2.0.0"
+    },
+    {
+     "change": "removed",
+     "symbol": "urllib3.connection.HTTPConnection.strict",
+     "version": "2.0.0"
+    },
+    {
+     "change": "removed",
+     "symbol": "urllib3.response.HTTPResponse.getheaders",
+     "version": "2.6.0"
+    },
+    {
+     "change": "removed",
+     "symbol": "urllib3.response.HTTPResponse.getheader",
+     "version": "2.6.0"
+    }
+   ],
+   "diff_sha": "94a1cf1c54dbfc45",
+   "defer_reason": "Retry(method_whitelist=...) must be migrated to allowed_methods first; owner: platform team",
+   "deferred_target": "2.8.1",
+   "updated_at": "2026-12-17T19:47:35+01:00"
+  }
+ ],
+ "events": [
+  {
+   "id": 1,
+   "ts": "2026-12-17T19:45:42+01:00",
+   "package": "*",
+   "action": "prepare",
+   "detail": "mode=offline-fixtures outdated=4"
+  },
+  {
+   "id": 2,
+   "ts": "2026-12-17T19:45:47+01:00",
+   "package": "idna",
+   "action": "scan",
+   "detail": "safe (LLM extraction via OpenClaw)"
+  },
+  {
+   "id": 3,
+   "ts": "2026-12-17T19:45:47+01:00",
+   "package": "packaging",
+   "action": "scan",
+   "detail": "safe (LLM extraction via OpenClaw)"
+  },
+  {
+   "id": 4,
+   "ts": "2026-12-17T19:45:47+01:00",
+   "package": "tabulate",
+   "action": "scan",
+   "detail": "safe (LLM extraction via OpenClaw)"
+  },
+  {
+   "id": 5,
+   "ts": "2026-12-17T19:45:47+01:00",
+   "package": "urllib3",
+   "action": "scan",
+   "detail": "breaks-code (LLM extraction via OpenClaw)"
+  },
+  {
+   "id": 6,
+   "ts": "2026-12-17T19:46:30+01:00",
+   "package": "urllib3",
+   "action": "defer",
+   "detail": "Retry(method_whitelist=...) must be migrated to allowed_methods first; owner: platform team"
+  },
+  {
+   "id": 7,
+   "ts": "2026-12-17T19:47:04+01:00",
+   "package": "idna",
+   "action": "apply",
+   "detail": "-> 3.22; pytest: 10 passed, 2 warnings in 0.13s"
+  },
+  {
+   "id": 8,
+   "ts": "2026-12-17T19:47:04+01:00",
+   "package": "packaging",
+   "action": "apply",
+   "detail": "-> 26.4; pytest: 10 passed, 2 warnings in 0.13s"
+  },
+  {
+   "id": 9,
+   "ts": "2026-12-17T19:47:04+01:00",
+   "package": "tabulate",
+   "action": "apply",
+   "detail": "-> 0.10.0; pytest: 10 passed, 2 warnings in 0.13s"
+  },
+  {
+   "id": 10,
+   "ts": "2026-12-17T19:47:34+01:00",
+   "package": "*",
+   "action": "prepare",
+   "detail": "mode=offline-fixtures outdated=1"
+  },
+  {
+   "id": 11,
+   "ts": "2026-12-17T19:47:35+01:00",
+   "package": "urllib3",
+   "action": "scan",
+   "detail": "deferred (ledger cache (no LLM call))"
+  }
+ ],
+ "table": "package     installed -> target  bump   verdict   evidence\n----------------------------------------------------------\nidna             3.22 -> 3.22    minor  UPGRADED  applied 3.22; pytest: 10 passed, 2 warnings in 0.13s\npackaging        26.4 -> 26.4    major  UPGRADED  applied 26.4; pytest: 10 passed, 2 warnings in 0.13s\ntabulate       0.10.0 -> 0.10.0  minor  UPGRADED  applied 0.10.0; pytest: 10 passed, 2 warnings in 0.13s\nurllib3       1.26.20 -> 2.8.1   major  DEFERRED  fleetcheck/http.py:16"
+}
