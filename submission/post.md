@@ -4,8 +4,6 @@ published: false
 tags: devchallenge, openclawchallenge, python, ai
 ---
 
-<!-- PRE-PUBLISH TODOs: (1) push the repo to github.com/nasiru-dev/upgrade-scout so the image URLs below resolve; (2) replace VIDEO: TODO with the YouTube link. -->
-
 *This is a submission for the [OpenClaw Challenge: Round 2](https://dev.to/challenges/openclaw-2026-12-16).*
 
 ## What it does
@@ -65,7 +63,7 @@ On the demo repo, one sentence (`scan`) told me that a **five-major jump** (`pac
 
 ## Demo
 
-VIDEO: TODO
+{% embed https://youtu.be/mfmaLCMd2qc %}
 
 *(60 s, silent. Every terminal panel in it is rendered from the raw `openclaw agent exec --json` envelopes and the ledger of the real run below. The renderer is `demo/render.py`.)*
 
@@ -129,7 +127,7 @@ urllib3       1.26.20 -> 2.8.1   major  DEFERRED  fleetcheck/http.py:16
 
 ## Setup
 
-Repo: **https://github.com/nasiru-dev/upgrade-scout** <!-- TODO: create + push before publishing -->
+Repo: [github.com/nasiru-dev/upgrade-scout](https://github.com/nasiru-dev/upgrade-scout)
 
 ```bash
 npm i -g openclaw@2026.12.14          # Node 24.16+ ; tested on Node 24.24.0
