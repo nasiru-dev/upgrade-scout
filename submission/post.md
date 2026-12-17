@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Scout: an OpenClaw agent that proves which dependency upgrades break your code, at file:line"
-published: false
+published: true
 tags: devchallenge, openclawchallenge, python, ai
 ---
 
